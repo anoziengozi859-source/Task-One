@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskBoard - Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <h2 class="logo">TaskBoard</h2>
+
+      <div class="user">
+        <span>JD</span>
+        <p>John Doe</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="welcome">
+        <div>
+          <h1>My Workspace</h1>
+          <p>Organise your tasks and keep track of your progress.</p>
+        </div>
+      </section>
+
+      <section class="add-task-section">
+        <h2>Add New Task</h2>
+
+        <form class="task-form">
+          <input
+            type="text"
+            placeholder="Enter task title"
+            aria-label="Task title"
+          />
+
+          <select aria-label="Select priority">
+            <option value="">Select Priority</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+
+          <button type="button">Add Task</button>
+        </form>
+      </section>
+
+      <section class="board-section">
+        <div class="board-heading">
+          <h2>My Project Board</h2>
+          <p>Manage your daily activities.</p>
+        </div>
+
+        <div class="board">
+          <div class="column">
+            <div class="column-header">
+              <h3>To Do</h3>
+              <span class="task-count">2</span>
+            </div>
+
+            <div class="task-card">
+              <h4 class="task-title">Design Homepage</h4>
+
+              <span class="priority priority-high"> High </span>
+
+              <p class="due-date">Due: Dec 24, 2026</p>
+            </div>
+
+            <div class="task-card">
+              <h4 class="task-title">Create Wireframes</h4>
+
+              <span class="priority priority-medium"> Medium </span>
+
+              <p class="due-date">Due: Dec 26, 2026</p>
+            </div>
+          </div>
+
+          <div class="column">
+            <div class="column-header">
+              <h3>In Progress</h3>
+              <span class="task-count">2</span>
+            </div>
+
+            <div class="task-card">
+              <h4 class="task-title">Build Navigation</h4>
+
+              <span class="priority priority-high"> High </span>
+
+              <p class="due-date">Due: Dec 27, 2026</p>
+            </div>
+
+            <div class="task-card">
+              <h4 class="task-title">Style Task Cards</h4>
+
+              <span class="priority priority-low"> Low </span>
+
+              <p class="due-date">Due: Dec 28, 2026</p>
+            </div>
+          </div>
+
+          <div class="column">
+            <div class="column-header">
+              <h3>Done</h3>
+              <span class="task-count">2</span>
+            </div>
+
+            <div class="task-card">
+              <h4 class="task-title">Create Project Folder</h4>
+
+              <span class="priority priority-low"> Low </span>
+
+              <p class="due-date">Due: Dec 19, 2026</p>
+            </div>
+
+            <div class="task-card">
+              <h4 class="task-title">Set Up HTML Structure</h4>
+
+              <span class="priority priority-medium"> Medium </span>
+
+              <p class="due-date">Due: Dec 20, 2026</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 TaskBoard. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

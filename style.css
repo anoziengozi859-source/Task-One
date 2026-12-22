@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+:root {
+  --primary-color: #7545d6;
+  --background-color: #f6f5fa;
+  --card-color: #ffffff;
+  --text-color: #29243b;
+  --muted-color: #858091;
+
+  --high-bg: #ffe5e5;
+  --high-text: #d93636;
+
+  --medium-bg: #fff1d6;
+  --medium-text: #b7791f;
+
+  --low-bg: #e1f5e8;
+  --low-text: #238447;
+}
+
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+}
+
+.header {
+  width: 100%;
+  height: 75px;
+  background: var(--card-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  border-bottom: 1px solid #eae7f0;
+}
+
+.logo {
+  color: var(--primary-color);
+  font-size: 25px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user span {
+  width: 38px;
+  height: 38px;
+  background: #eee6ff;
+  color: var(--primary-color);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.user p {
+  font-size: 14px;
+}
+
+.container {
+  width: 90%;
+  margin: 35px auto;
+}
+
+.welcome {
+  margin-bottom: 25px;
+}
+
+.welcome h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: var(--muted-color);
+  font-size: 14px;
+}
+
+.add-task-section {
+  background: var(--card-color);
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 35px;
+}
+
+.add-task-section h2 {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.task-form {
+  display: flex;
+  gap: 15px;
+}
+
+.task-form input,
+.task-form select {
+  height: 45px;
+  border: 1px solid #ddd8e8;
+  border-radius: 6px;
+  padding: 0 12px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-form select {
+  width: 180px;
+}
+
+.task-form button {
+  width: 120px;
+  height: 45px;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.board-heading {
+  margin-bottom: 20px;
+}
+
+.board-heading h2 {
+  font-size: 21px;
+  margin-bottom: 7px;
+}
+
+.board-heading p {
+  color: var(--muted-color);
+  font-size: 14px;
+}
+
+.board {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.column {
+  min-width: 0;
+  min-height: 320px;
+  background: #eeecf4;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.column-header h3 {
+  font-size: 16px;
+}
+
+.task-count {
+  background: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.task-card {
+  width: 100%;
+  background: var(--card-color);
+  border-radius: 8px;
+  padding: 17px;
+  margin-bottom: 15px;
+  border: 1px solid #eeeaf3;
+}
+
+.task-title {
+  font-size: 15px;
+  margin-bottom: 13px;
+}
+
+.priority {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.priority-high {
+  background: var(--high-bg);
+  color: var(--high-text);
+}
+
+.priority-medium {
+  background: var(--medium-bg);
+  color: var(--medium-text);
+}
+
+.priority-low {
+  background: var(--low-bg);
+  color: var(--low-text);
+}
+
+.due-date {
+  color: var(--muted-color);
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+footer {
+  width: 100%;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--muted-color);
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+
+  .task-form {
+    flex-wrap: wrap;
+  }
+
+  .task-form input {
+    flex-basis: 100%;
+  }
+
+  .task-form select {
+    flex: 1;
+    width: auto;
+  }
+
+  .container {
+    width: 92%;
+  }
+}
+
+@media (max-width: 400px) {
+  .task-form select,
+  .task-form button {
+    width: 100%;
+    flex-basis: 100%;
+  }
+
+  .welcome h1 {
+    font-size: 23px;
+  }
+}
