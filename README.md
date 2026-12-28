@@ -37,3 +37,29 @@ Anozie Maryolivia
 ## Project Status
 
 Week 1 - Frontend Development Training
+
+---
+
+# Week 2 - JavaScript Functionality
+
+## About the Task
+
+This task builds on the Week 1 TaskBoard project by adding JavaScript functionality to make the Kanban board interactive.
+
+## Features Added
+
+- Add new tasks.
+- Move tasks between To Do, In Progress and Done.
+- Delete tasks with confirmation.
+- Automatically update task counts.
+- Dynamically display tasks using JavaScript.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Project Status
+
+Week 2 - JavaScript Functionality Completed
