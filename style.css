@@ -243,6 +243,47 @@ footer {
   font-size: 12px;
 }
 
+.move-left,
+.move-right,
+.delete-task {
+  height: 30px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.move-left {
+  background-color: #eee8fc;
+  color: #7545d6;
+}
+
+.move-right {
+  background-color: #7545d6;
+  color: white;
+}
+
+.delete-task {
+  background-color: #ffe8e8;
+  color: #d93636;
+}
+
+.move-left:hover,
+.move-right:hover,
+.delete-task:hover {
+  opacity: 0.8;
+}
+
+.task-card button {
+  margin-top: 10px;
+  margin-right: 6px;
+}
+
+.due-date {
+  margin-bottom: 5px;
+}
+
 @media (max-width: 700px) {
   .board {
     grid-template-columns: 1fr;

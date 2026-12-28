@@ -42,7 +42,7 @@
             <option value="high">High</option>
           </select>
 
-          <button type="button">Add Task</button>
+          <button type="submit">Add Task</button>
         </form>
       </section>
 
@@ -53,72 +53,24 @@
         </div>
 
         <div class="board">
-          <div class="column">
+          <div class="column" data-status="todo">
             <div class="column-header">
               <h3>To Do</h3>
               <span class="task-count">2</span>
             </div>
-
-            <div class="task-card">
-              <h4 class="task-title">Design Homepage</h4>
-
-              <span class="priority priority-high"> High </span>
-
-              <p class="due-date">Due: Dec 24, 2026</p>
-            </div>
-
-            <div class="task-card">
-              <h4 class="task-title">Create Wireframes</h4>
-
-              <span class="priority priority-medium"> Medium </span>
-
-              <p class="due-date">Due: Dec 26, 2026</p>
-            </div>
           </div>
 
-          <div class="column">
+          <div class="column" data-status="in-progress">
             <div class="column-header">
               <h3>In Progress</h3>
               <span class="task-count">2</span>
             </div>
-
-            <div class="task-card">
-              <h4 class="task-title">Build Navigation</h4>
-
-              <span class="priority priority-high"> High </span>
-
-              <p class="due-date">Due: Dec 27, 2026</p>
-            </div>
-
-            <div class="task-card">
-              <h4 class="task-title">Style Task Cards</h4>
-
-              <span class="priority priority-low"> Low </span>
-
-              <p class="due-date">Due: Dec 28, 2026</p>
-            </div>
           </div>
 
-          <div class="column">
+          <div class="column" data-status="done">
             <div class="column-header">
               <h3>Done</h3>
               <span class="task-count">2</span>
-            </div>
-
-            <div class="task-card">
-              <h4 class="task-title">Create Project Folder</h4>
-
-              <span class="priority priority-low"> Low </span>
-
-              <p class="due-date">Due: Dec 19, 2026</p>
-            </div>
-
-            <div class="task-card">
-              <h4 class="task-title">Set Up HTML Structure</h4>
-
-              <span class="priority priority-medium"> Medium </span>
-
-              <p class="due-date">Due: Dec 20, 2026</p>
             </div>
           </div>
         </div>
